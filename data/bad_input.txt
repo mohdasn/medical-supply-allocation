@@ -1,0 +1,4 @@
+# Invalid file: the score on line 4 is not a number -> program shows an error
+12
+First-aid kits, 4, 20
+Antibiotics, 3, abc

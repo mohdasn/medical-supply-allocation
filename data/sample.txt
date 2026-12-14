@@ -1,0 +1,9 @@
+# Emergency Medical Supply Allocation - sample input from the project sheet
+# First data line: vehicle capacity (kg)
+# Other lines: name, weight (kg), importance score
+12
+First-aid kits, 4, 20
+Antibiotics, 3, 18
+Surgical equipment, 6, 25
+IV fluids, 5, 24
+Diagnostic kits, 2, 12

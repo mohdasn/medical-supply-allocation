@@ -1,0 +1,4 @@
+# Greedy is NOT optimal here: Greedy = 2, optimal = 15
+10
+Masks, 1, 2
+Ventilator, 10, 15
